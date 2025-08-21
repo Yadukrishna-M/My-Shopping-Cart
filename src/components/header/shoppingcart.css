@@ -1,0 +1,12 @@
+.shopping-cart-title {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 2px solid #115cff;
+    padding-bottom: 10px;
+    font-family: 'Arial, sans-serif';
+  }
